@@ -4,17 +4,17 @@ This is a workflow to perform the ancestry-genotype intersection of union test (
 
 # Step i: Perform local ancestry inference (Pre-Step)
 
-Call local ancestry using RFMIX (https://github.com/slowkoni/rfmix) and a suitable reference panel.
+Call local ancestry using RFMIX (Maples et al., 2013; https://github.com/slowkoni/rfmix) and a suitable reference panel.
 
 
 # Step ii: Perform admixture mapping (Pre-Step)
 
-Import RFMIX local ancestry posterior probabilities as PLINK v.2 dosages using LAMisc package (https://github.com/tszfungc/LAmisc) from Tsz Fung Chan. Use PLINK v.2  to perform association testing. 
+Import RFMIX local ancestry posterior probabilities as PLINK v.2 (Chang et al., 2015) dosages using LAMisc package (https://github.com/tszfungc/LAmisc) from Tsz Fung Chan. Use PLINK v.2  to perform association testing. 
 
 
 # Step iii: Obtain ancestry specific VCF files using Tractor (Pre-Step)
 
-Run scripts from Tractor (https://github.com/Atkinson-Lab/Tractor)
+Run scripts from Tractor repository (Atkinson et al., 2021; https://github.com/Atkinson-Lab/Tractor).
 
 
 # Step 1: Use ancestry-specific VCF files to generate VCF files stratified by copies of your index ancestry (e.g. 0 copies of Indigenous American ancestry, 1 copy of IA, 2 copies of IA)
