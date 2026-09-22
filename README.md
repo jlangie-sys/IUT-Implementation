@@ -9,7 +9,7 @@ Call local ancestry using RFMIX (https://github.com/slowkoni/rfmix) and a suitab
 
 # Step ii: Perform admixture mapping (Pre-Step)
 
-Import RFMIX local ancestry posterior probabilities as PLINK dosages using LAMisc package (https://github.com/tszfungc/LAmisc) from Tsz Fung Chan. Use PLINK to perform association testing. 
+Import RFMIX local ancestry posterior probabilities as PLINK v.2 dosages using LAMisc package (https://github.com/tszfungc/LAmisc) from Tsz Fung Chan. Use PLINK v.2  to perform association testing. 
 
 
 # Step iii: Obtain ancestry specific VCF files using Tractor (Pre-Step)
@@ -23,7 +23,7 @@ Run fileprep.sh. This script calls file_prep_IUT.py to format VCF files for use 
 
 # Step 2: Perform local-ancestry adjusted association testing
 
-Run la_strat_assoc_fin.sh. This script calls plink2 (Chang et al., 2015) to perform local ancestry stratified association testing in each of the outputted VCF files and meta-analyzes the results using METAL (Willer et al., 2010). It takes vcf files, a pheno file (PLINK format), covariate file (PLINK format), trait name, effect column name, and PLINK extension name as input. The script will output meta-analyzed summary statistics (".geno.condition.la.sumstat".txt) and per strata allele frequency files ("zero_cp_amr_edit.afreq","one_cp_amr_edit.afreq", "two_cp_amr_edit.afreq"). Run "bash la_strat_assoc_fin.sh -h" for help. 
+Run la_strat_assoc_fin.sh. This script calls PLINK v.2 (Chang et al., 2015) to perform local ancestry stratified association testing in each of the outputted VCF files and meta-analyzes the results using METAL (Willer et al., 2010). It takes vcf files, a pheno file (PLINK format), covariate file (PLINK format), trait name, effect column name, and PLINK extension name as input. The script will output meta-analyzed summary statistics (".geno.condition.la.sumstat".txt) and per strata allele frequency files ("zero_cp_amr_edit.afreq","one_cp_amr_edit.afreq", "two_cp_amr_edit.afreq"). Run "bash la_strat_assoc_fin.sh -h" for help. 
 
 
 
